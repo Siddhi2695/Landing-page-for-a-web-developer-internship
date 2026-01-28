@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.hero {
+  background-color: #6c7ae0;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  background-color: #fff;
+  color: #6c7ae0;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Sections */
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.section li {
+  margin: 10px 0;
+}
+
+.light {
+  background-color: #f4f4f4;
+}
+
+/* CTA */
+.cta {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.cta button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #6c7ae0;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+}
